@@ -24,7 +24,7 @@ This sonarqube plugin detects anti patterns and code smells, by means of the [Pt
 
 **LongParameterList:** A class that has (at least) one method with a too long list of parameters in comparison to the average number of parameters per methods in the system.
 
-**ManyFieldAttributesButNotComplex: **A class that declares many attributes but which is not complex and, hence, more likely to be some kind of data class holding values without providing behaviour.
+**ManyFieldAttributesButNotComplex:** A class that declares many attributes but which is not complex and, hence, more likely to be some kind of data class holding values without providing behaviour.
 
 **MessageChains:** A class that uses a long chain of method invocations to realise (at least) one of its functionality.
 
@@ -32,7 +32,7 @@ This sonarqube plugin detects anti patterns and code smells, by means of the [Pt
 
 **SpaghettiCode:** A class with no structure, declaring long methods with no parameters, and utilising global variables.
 
-**SpeculativeGenerality: **A class that is defined as abstract but that has very few children, which do not make use of its methods
+**SpeculativeGenerality:** A class that is defined as abstract but that has very few children, which do not make use of its methods
 
 **SwissArmyKnife:** A complex class that offers a high number of services, for example, a complex class implementing a high number of interfaces.
 
