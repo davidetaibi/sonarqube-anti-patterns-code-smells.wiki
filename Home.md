@@ -1,7 +1,8 @@
 This sonarqube plugin detects anti patterns and code smells, by means of the [Ptidej 5 library](https://bitbucket.org/ptidejteam/ptidej-5).
 
 ## Antipatterns and code smells detected (Metrics)
-**AntiSingleton: ** A class that provides mutable class variables, which consequently could be used as global variables.
+
+**AntiSingleton:** A class that provides mutable class variables, which consequently could be used as global variables.
 
 **BaseClassKnowsDerivedClass:** A class that invokes or has at least binary-class relationship pointing to one of its subclasses.
 
