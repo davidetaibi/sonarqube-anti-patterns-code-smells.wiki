@@ -1,19 +1,19 @@
 This sonarqube plugin detects anti patterns and code smells, by means of the Ptidej 5 library (https://bitbucket.org/ptidejteam/ptidej-5).
 
 ## Antipatterns and code smells detected (Metrics)
-**AntiSingleton: **A class that provides mutable class variables, which consequently could be used as global variables.
+**AntiSingleton: ** A class that provides mutable class variables, which consequently could be used as global variables.
 
 **BaseClassKnowsDerivedClass:** A class that invokes or has at least binary-class relationship pointing to one of its subclasses.
 
 **BaseClassShouldBeAbstract:** A class that has many subclasses without being abstract.
 
-Blob: A large controller class that depends on data stored in surrounding data classes. A large class declares many fields and methods with a low cohesion.
+**Blob:** A large controller class that depends on data stored in surrounding data classes. A large class declares many fields and methods with a low cohesion.
 
-ClassDataShouldBePrivate: A class that exposes its fields, thus violating the principle of encapsulation.
+**ClassDataShouldBePrivate:** A class that exposes its fields, thus violating the principle of encapsulation.
 
-ComplexClass:A class that has (at least) one large and complex method, in terms of cyclomatic complexity and LOCs.
+**ComplexClass:** A class that has (at least) one large and complex method, in terms of cyclomatic complexity and LOCs.
 
-FunctionalDecomposition: A main class, i.e., a class with a procedural name, such as Compute or Display, in which inheritance and polymorphism are scarcely used, that is associated with small classes, which declare many private fields and implement only a few methods.
+**FunctionalDecomposition:** A main class, i.e., a class with a procedural name, such as Compute or Display, in which inheritance and polymorphism are scarcely used, that is associated with small classes, which declare many private fields and implement only a few methods.
 
 **LargeClass:** A class that has grown too large in term of LOCs.
 
