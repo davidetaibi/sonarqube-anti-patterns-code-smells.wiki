@@ -50,3 +50,4 @@ This plug-in has been tested with Sonarqube 5.4 and 5.5
 -- Copy the Antipatterns jar file in the plugins folder of your Sonarqube installation.
 
 -- Restart the Sonarqube process in your machine.
+-- Add a widget to visualiza code smells and anti-patterns (Configure widget -> add widget)
