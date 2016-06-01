@@ -18,7 +18,7 @@ This sonarqube plugin detects anti patterns and code smells, by means of the [Pt
 
 **LargeClass:** A class that has grown too large in term of LOCs.
 
-**LazyClass: ** A class that has few fields and methods.
+**LazyClass:** A class that has few fields and methods.
 
 **LongMethod:** A class that has (at least) a method that is very long, in term of LOCs.
 
@@ -50,4 +50,5 @@ This plug-in has been tested with Sonarqube 5.4 and 5.5
 -- Copy the Antipatterns jar file in the plugins folder of your Sonarqube installation.
 
 -- Restart the Sonarqube process in your machine.
--- Add a widget to visualiza code smells and anti-patterns (Configure widget -> add widget)
+
+-- Add a widget to visualize code smells and anti-patterns (Configure widget -> add widget)
