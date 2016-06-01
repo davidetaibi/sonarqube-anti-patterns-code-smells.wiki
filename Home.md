@@ -18,7 +18,7 @@ This sonarqube plugin detects anti patterns and code smells, by means of the [Pt
 
 **LargeClass:** A class that has grown too large in term of LOCs.
 
-**LazyClass: **A class that has few fields and methods.
+**LazyClass: ** A class that has few fields and methods.
 
 **LongMethod:** A class that has (at least) a method that is very long, in term of LOCs.
 
